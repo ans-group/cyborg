@@ -91,6 +91,7 @@ func main() {
 			Delay:                parsedDelayDuration,
 			RequestLoggerManager: logManager,
 			Stats:                stats,
+			URL:				  url,
 			Client:               client,
 			Request: func() (*http.Request, error) {
 				bodyBuf := new(bytes.Buffer)

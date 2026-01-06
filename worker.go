@@ -14,6 +14,7 @@ type Worker struct {
 	Delay                *time.Duration
 	Request              func() (*http.Request, error)
 	RequestLoggerManager *RequestLoggerManager
+	URL					 string
 	Stats                *Stats
 	Client               *http.Client
 }
@@ -66,6 +67,7 @@ func (w *Worker) work() {
 func (w *Worker) success(msg string, statusCode int, requestTime time.Duration) {
 	w.Stats.Success <- struct{}{}
 	w.RequestLoggerManager.Log(RequestLogEntry{
+		URL:		 w.URL,
 		StatusCode:  statusCode,
 		RequestTime: requestTime,
 		Worker:      w.Number,

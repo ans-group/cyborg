@@ -37,12 +37,12 @@ Example output:
 2020/06/23 14:43:47 [Worker 2] Starting worker
 2020/06/23 14:43:47 [Worker 1] Starting worker
 2020/06/23 14:43:47 [Worker 3] Starting worker
-2020/06/23 14:43:47 [Worker 1] Got result with status code [200] in [111.9991ms]
-2020/06/23 14:43:47 [Worker 2] Got result with status code [200] in [132.9937ms]
-2020/06/23 14:43:47 [Worker 3] Got result with status code [200] in [109.0029ms]
-2020/06/23 14:43:50 [Worker 1] Got result with status code [200] in [70.9984ms]
-2020/06/23 14:43:50 [Worker 3] Got result with status code [200] in [76.9929ms]
-2020/06/23 14:43:50 [Worker 2] Got result with status code [200] in [80.9952ms]
+2020/06/23 14:43:47 [Worker 1] https://ans.co.uk - Status code [200] in [111.9991ms]
+2020/06/23 14:43:47 [Worker 2] https://ans.co.uk - Status code [200] in [132.9937ms]
+2020/06/23 14:43:47 [Worker 3] https://ans.co.uk - Status code [200] in [109.0029ms]
+2020/06/23 14:43:50 [Worker 1] https://ans.co.uk - Status code [200] in [70.9984ms]
+2020/06/23 14:43:50 [Worker 3] https://ans.co.uk - Status code [200] in [76.9929ms]
+2020/06/23 14:43:50 [Worker 2] https://ans.co.uk - Status code [200] in [80.9952ms]
 2020/06/23 14:43:51 Caught interupt signal, instructing workers to stop
 2020/06/23 14:43:53 [Worker 1] Worker stopped
 2020/06/23 14:43:53 [Worker 3] Worker stopped
