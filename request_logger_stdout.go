@@ -15,7 +15,7 @@ func (l *RequestLoggerStdout) Log(entry RequestLogEntry) {
 	if entry.Error != nil {
 		log.Printf("[Worker %d] Request failure: %s", entry.Worker, entry.Error)
 	} else {
-		log.Printf("[Worker %d] Got result with status code [%s] in [%s]", entry.Worker, formatStatusCodeString(entry.StatusCode, l.NoColour), entry.RequestTime)
+		log.Printf("[Worker %d] %s - Status code [%s] in [%s]", entry.Worker, entry.URL, formatStatusCodeString(entry.StatusCode, l.NoColour), entry.RequestTime)
 	}
 }
 
